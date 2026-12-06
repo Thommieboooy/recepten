@@ -1,0 +1,718 @@
+{
+ "updated": "2026-12",
+ "month": "december 2026",
+ "recipes": [
+  {
+   "id": "kip-groente-tray",
+   "title": "Sheet-pan kip met groenten",
+   "time": 30,
+   "difficulty": "Makkelijk",
+   "category": "Diner",
+   "tags": [
+    "high-protein",
+    "glutenvrij"
+   ],
+   "servings": 2,
+   "ingredients": [
+    "2 kipfilets (ca. 300 g)",
+    "1 courgette",
+    "1 rode paprika",
+    "1 rode ui",
+    "200 g cherrytomaten",
+    "2 el olijfolie",
+    "1 tl paprikapoeder",
+    "1 tl gerookte paprika",
+    "Zout en peper",
+    "Snufje oregano"
+   ],
+   "steps": [
+    "Verwarm de oven voor op 200 °C.",
+    "Snijd kip, courgette, paprika en ui in gelijke stukken.",
+    "Meng met olie en kruiden, verdeel over een bakplaat met bakpapier.",
+    "Bak 20 tot 25 minuten tot de kip gaar is (kern 74 °C).",
+    "Voeg de tomaten de laatste 5 minuten toe."
+   ],
+   "source_note": "Originele uitwerking op basis van gezonde, snelle basiscombinaties."
+  },
+  {
+   "id": "linzensoep",
+   "title": "Snelle linzensoep met spinazie",
+   "time": 25,
+   "difficulty": "Makkelijk",
+   "category": "Soep",
+   "tags": [
+    "vegetarisch",
+    "vegan",
+    "glutenvrij",
+    "batch"
+   ],
+   "servings": 4,
+   "ingredients": [
+    "200 g rode linzen",
+    "1 ui",
+    "2 wortels",
+    "2 teen knoflook",
+    "1 l groentebouillon",
+    "1 blik tomaten in blokjes",
+    "100 g verse spinazie",
+    "1 tl komijn",
+    "1 el olijfolie",
+    "Citroensap"
+   ],
+   "steps": [
+    "Fruit ui, wortel en knoflook 5 minuten in de olie.",
+    "Voeg komijn, linzen, tomaten en bouillon toe.",
+    "Laat 15 minuten zachtjes koken tot de linzen zacht zijn.",
+    "Pureer eventueel een deel met de staafmixer.",
+    "Roer de spinazie erdoor en breng op smaak met citroensap."
+   ],
+   "source_note": "Originele uitwerking op basis van gezonde, snelle basiscombinaties."
+  },
+  {
+   "id": "havermout-bessen",
+   "title": "Overnight oats met bessen",
+   "time": 5,
+   "difficulty": "Heel makkelijk",
+   "category": "Ontbijt",
+   "tags": [
+    "vegetarisch",
+    "batch",
+    "high-protein"
+   ],
+   "servings": 1,
+   "ingredients": [
+    "50 g havermout",
+    "150 ml magere melk of plantaardige drink",
+    "150 g skyr of Griekse yoghurt",
+    "1 tl chiazaad",
+    "100 g bevroren bessen",
+    "1 tl honing (optioneel)"
+   ],
+   "steps": [
+    "Meng havermout, melk, skyr en chiazaad in een pot.",
+    "Dek af en zet minimaal 4 uur of een nacht in de koelkast.",
+    "Serveer met bessen en eventueel een druppel honing."
+   ],
+   "source_note": "Originele uitwerking op basis van gezonde, snelle basiscombinaties."
+  },
+  {
+   "id": "quinoa-bowl",
+   "title": "Mediterrane quinoa bowl",
+   "time": 20,
+   "difficulty": "Makkelijk",
+   "category": "Lunch",
+   "tags": [
+    "vegetarisch",
+    "glutenvrij",
+    "meal-prep"
+   ],
+   "servings": 2,
+   "ingredients": [
+    "150 g quinoa",
+    "1 komkommer",
+    "150 g cherrytomaten",
+    "1 blik kikkererwten",
+    "50 g Kalamata-olijven",
+    "100 g feta light",
+    "Handje rucola",
+    "2 el olijfolie",
+    "Citroensap",
+    "Oregano"
+   ],
+   "steps": [
+    "Kook de quinoa volgens de verpakking en laat afkoelen.",
+    "Snijd komkommer en tomaten in stukjes; spoel de kikkererwten af.",
+    "Meng alles met olie, citroensap en oregano.",
+    "Verdeel over twee kommen en garneer met feta en rucola."
+   ],
+   "source_note": "Originele uitwerking op basis van gezonde, snelle basiscombinaties."
+  },
+  {
+   "id": "zalm-broccoli",
+   "title": "Zalm met broccoli en citroen",
+   "time": 20,
+   "difficulty": "Makkelijk",
+   "category": "Diner",
+   "tags": [
+    "high-protein",
+    "glutenvrij",
+    "omega-3"
+   ],
+   "servings": 2,
+   "ingredients": [
+    "2 zalmfilets (ca. 150 g)",
+    "300 g broccoliroosjes",
+    "1 citroen",
+    "1 el olijfolie",
+    "1 teen knoflook",
+    "Zout, peper, dille"
+   ],
+   "steps": [
+    "Verwarm de oven op 200 °C.",
+    "Leg zalm en broccoli op een bakplaat, besprenkel met olie en citroensap.",
+    "Bak 12 tot 15 minuten.",
+    "Serveer met citroenpartjes en dille."
+   ],
+   "source_note": "Originele uitwerking op basis van gezonde, snelle basiscombinaties."
+  },
+  {
+   "id": "shakshuka",
+   "title": "Shakshuka met tomaat en ei",
+   "time": 25,
+   "difficulty": "Makkelijk",
+   "category": "Ontbijt",
+   "tags": [
+    "vegetarisch",
+    "glutenvrij"
+   ],
+   "servings": 2,
+   "ingredients": [
+    "1 ui",
+    "1 rode paprika",
+    "2 teen knoflook",
+    "1 blik gepelde tomaten",
+    "1 tl komijn",
+    "1 tl paprikapoeder",
+    "4 eieren",
+    "Peterselie",
+    "1 el olijfolie"
+   ],
+   "steps": [
+    "Fruit ui en paprika in de olie tot zacht.",
+    "Voeg knoflook en kruiden toe, daarna de tomaten.",
+    "Laat 10 minuten sudderen tot het dikker wordt.",
+    "Maak 4 kuiltjes, breek er een ei in per kuiltje.",
+    "Dek af en laat 6 tot 8 minuten garen. Garneer met peterselie."
+   ],
+   "source_note": "Originele uitwerking op basis van gezonde, snelle basiscombinaties."
+  },
+  {
+   "id": "kip-wrap",
+   "title": "Kip-avocado wrap",
+   "time": 10,
+   "difficulty": "Heel makkelijk",
+   "category": "Lunch",
+   "tags": [
+    "high-protein",
+    "snel"
+   ],
+   "servings": 1,
+   "ingredients": [
+    "1 volkoren wrap",
+    "100 g gekookte kipfilet",
+    "1/2 avocado",
+    "Handje sla",
+    "1 tomaat",
+    "2 el Griekse yoghurt",
+    "Citroensap",
+    "Zout en peper"
+   ],
+   "steps": [
+    "Prak de avocado met citroensap en zout.",
+    "Snijd kip, tomaat en sla.",
+    "Smeer de wrap in met yoghurt en avocado, beleg met de rest.",
+    "Rol strak op en halveer."
+   ],
+   "source_note": "Originele uitwerking op basis van gezonde, snelle basiscombinaties."
+  },
+  {
+   "id": "tofu-roerbak",
+   "title": "Tofu roerbak met groenten",
+   "time": 15,
+   "difficulty": "Makkelijk",
+   "category": "Diner",
+   "tags": [
+    "vegan",
+    "glutenvrij",
+    "snel"
+   ],
+   "servings": 2,
+   "ingredients": [
+    "250 g stevige tofu",
+    "200 g broccoli",
+    "1 paprika",
+    "100 g taugé",
+    "2 el sojasaus (glutenvrij)",
+    "1 el sesamolie",
+    "1 tl gember",
+    "2 teen knoflook",
+    "Sesamzaad"
+   ],
+   "steps": [
+    "Dep de tofu droog en snijd in blokjes.",
+    "Bak de tofu in de olie tot goudbruin en haal uit de pan.",
+    "Roerbak groenten, gember en knoflook 4 minuten.",
+    "Voeg tofu, sojasaus en taugé toe en roerbak 1 minuut.",
+    "Bestrooi met sesamzaad."
+   ],
+   "source_note": "Originele uitwerking op basis van gezonde, snelle basiscombinaties."
+  },
+  {
+   "id": "kwark-pancakes",
+   "title": "Kwark-havermout pannenkoekjes",
+   "time": 15,
+   "difficulty": "Makkelijk",
+   "category": "Ontbijt",
+   "tags": [
+    "vegetarisch",
+    "high-protein"
+   ],
+   "servings": 2,
+   "ingredients": [
+    "2 eieren",
+    "150 g magere kwark",
+    "60 g havermout (fijngemalen)",
+    "1 banaan",
+    "1 tl bakpoeder",
+    "Kaneel",
+    "Kleine klont boter of bakspray"
+   ],
+   "steps": [
+    "Mix alles tot een glad beslag; laat 5 minuten staan.",
+    "Bak kleine pannenkoekjes in een droge antiaanbakpan.",
+    "Keer om als er bubbels verschijnen.",
+    "Serveer met fruit of yoghurt."
+   ],
+   "source_note": "Originele uitwerking op basis van gezonde, snelle basiscombinaties."
+  },
+  {
+   "id": "kikkererwten-curry",
+   "title": "Snelle kikkererwtencurry",
+   "time": 25,
+   "difficulty": "Makkelijk",
+   "category": "Diner",
+   "tags": [
+    "vegan",
+    "glutenvrij",
+    "batch"
+   ],
+   "servings": 4,
+   "ingredients": [
+    "2 blikken kikkererwten",
+    "1 ui",
+    "2 teen knoflook",
+    "1 el verse gember",
+    "1 blik kokosmelk light",
+    "1 blik tomaten in blokjes",
+    "2 el currypasta",
+    "200 g spinazie",
+    "Verse koriander"
+   ],
+   "steps": [
+    "Fruit ui, knoflook en gember in een beetje olie.",
+    "Roer currypasta erdoor en bak 1 minuut mee.",
+    "Voeg tomaten, kokosmelk en kikkererwten toe.",
+    "Laat 15 minuten sudderen, roer de spinazie erdoor.",
+    "Serveer met rijst of volkoren naan en koriander."
+   ],
+   "source_note": "Originele uitwerking op basis van gezonde, snelle basiscombinaties."
+  },
+  {
+   "id": "kip-wok-noedels",
+   "title": "Kip-wok met noedels",
+   "time": 20,
+   "difficulty": "Makkelijk",
+   "category": "Diner",
+   "tags": [
+    "high-protein"
+   ],
+   "servings": 2,
+   "ingredients": [
+    "2 kipfilets",
+    "150 g volkoren noedels",
+    "1 paprika",
+    "1 wortel",
+    "100 g sperziebonen",
+    "2 el sojasaus",
+    "1 el honing",
+    "1 limoen",
+    "Chiliflokken"
+   ],
+   "steps": [
+    "Kook de noedels en giet af.",
+    "Snijd kip in reepjes en bak die goudbruin.",
+    "Voeg groenten toe en roerbak 4 minuten.",
+    "Meng sojasaus, honing en limoensap; voeg toe met de noedels.",
+    "Garneer met chiliflokken."
+   ],
+   "source_note": "Originele uitwerking op basis van gezonde, snelle basiscombinaties."
+  },
+  {
+   "id": "caprese-ei",
+   "title": "Caprese-omelet",
+   "time": 10,
+   "difficulty": "Heel makkelijk",
+   "category": "Ontbijt",
+   "tags": [
+    "vegetarisch",
+    "glutenvrij",
+    "snel"
+   ],
+   "servings": 1,
+   "ingredients": [
+    "2 eieren",
+    "30 g mozzarella light",
+    "5 cherrytomaten",
+    "Handje basilicum",
+    "Zout en peper",
+    "1 tl olijfolie"
+   ],
+   "steps": [
+    "Klop de eieren met zout en peper.",
+    "Bak in de olie op middelhoog vuur tot de bodem stolt.",
+    "Leg mozzarella en gehalveerde tomaten op de helft.",
+    "Vouw dicht en laat nog 1 minuut garen. Garneer met basilicum."
+   ],
+   "source_note": "Originele uitwerking op basis van gezonde, snelle basiscombinaties."
+  },
+  {
+   "id": "bloemkool-rijst",
+   "title": "Bloemkoolrijst met gehaktballetjes",
+   "time": 30,
+   "difficulty": "Gemiddeld",
+   "category": "Diner",
+   "tags": [
+    "high-protein",
+    "glutenvrij",
+    "meal-prep"
+   ],
+   "servings": 3,
+   "ingredients": [
+    "400 g magere kipgehakt",
+    "1 ei",
+    "2 el havermout",
+    "1 tl oregano",
+    "1 bloemkool",
+    "1 el olijfolie",
+    "2 teen knoflook",
+    "Tomatensaus (zonder suiker)"
+   ],
+   "steps": [
+    "Verwarm de oven op 200 °C.",
+    "Meng gehakt, ei, havermout en oregano; vorm balletjes.",
+    "Bak 15 minuten in de oven.",
+    "Rijst de bloemkool fijn en bak 5 minuten met knoflook.",
+    "Serveer met tomatensaus en de balletjes."
+   ],
+   "source_note": "Originele uitwerking op basis van gezonde, snelle basiscombinaties."
+  },
+  {
+   "id": "energy-balls",
+   "title": "No-bake energy balls",
+   "time": 15,
+   "difficulty": "Heel makkelijk",
+   "category": "Snack",
+   "tags": [
+    "vegetarisch",
+    "vegan",
+    "glutenvrij",
+    "batch"
+   ],
+   "servings": 12,
+   "ingredients": [
+    "100 g dadels ontpit",
+    "80 g ongezouten pindakaas",
+    "50 g havermout",
+    "2 el chiazaad",
+    "2 el cacaonibs of pure chocolade",
+    "1 el honing (optioneel)"
+   ],
+   "steps": [
+    "Mix dadels en pindakaas in de keukenmachine tot een plakkerige massa.",
+    "Voeg havermout en chiazaad toe en pulseer kort.",
+    "Vorm 12 balletjes en rol door cacaonibs.",
+    "Bewaar in de koelkast tot een week."
+   ],
+   "source_note": "Originele uitwerking op basis van gezonde, snelle basiscombinaties."
+  },
+  {
+   "id": "hummus-plank",
+   "title": "Hummus-groenteplank",
+   "time": 10,
+   "difficulty": "Heel makkelijk",
+   "category": "Snack",
+   "tags": [
+    "vegan",
+    "glutenvrij",
+    "snel"
+   ],
+   "servings": 2,
+   "ingredients": [
+    "1 blik kikkererwten",
+    "1 el tahin",
+    "1 teen knoflook",
+    "Sap van 1/2 citroen",
+    "2 el olijfolie",
+    "Komijn",
+    "Paprika, komkommer, wortel, radijs"
+   ],
+   "steps": [
+    "Pureer kikkererwten met tahin, knoflook, citroensap en 2 el water.",
+    "Breng op smaak met zout en komijn.",
+    "Serveer met groentesticks en een scheut olijfolie."
+   ],
+   "source_note": "Originele uitwerking op basis van gezonde, snelle basiscombinaties."
+  },
+  {
+   "id": "courgette-spaghetti",
+   "title": "Courgette-spaghetti met tonijn",
+   "time": 15,
+   "difficulty": "Heel makkelijk",
+   "category": "Lunch",
+   "tags": [
+    "high-protein",
+    "glutenvrij",
+    "snel"
+   ],
+   "servings": 2,
+   "ingredients": [
+    "2 courgettes",
+    "1 blik tonijn in water",
+    "150 g cherrytomaten",
+    "1 teen knoflook",
+    "1 el olijfolie",
+    "Chilivlokken",
+    "Peterselie"
+   ],
+   "steps": [
+    "Maak lange linten of spaghetti van de courgette met een schilmesje of spiralizer.",
+    "Bak knoflook en tomaten 3 minuten in de olie.",
+    "Voeg courgette toe, 2 minuten meebakken.",
+    "Roer tonijn erdoor en garneer met peterselie en chili."
+   ],
+   "source_note": "Originele uitwerking op basis van gezonde, snelle basiscombinaties."
+  },
+  {
+   "id": "vis-taco",
+   "title": "Visvijgtacos met limoen-yoghurt",
+   "time": 20,
+   "difficulty": "Makkelijk",
+   "category": "Diner",
+   "tags": [
+    "high-protein",
+    "glutenvrij"
+   ],
+   "servings": 2,
+   "ingredients": [
+    "250 g witvis (kabeljauw of tilapia)",
+    "4 maïstortilla's",
+    "1/2 kool, fijngesneden",
+    "2 el Griekse yoghurt",
+    "Sap van 1 limoen",
+    "1 tl komijn",
+    "1 tl paprikapoeder",
+    "Koriander"
+   ],
+   "steps": [
+    "Bestrooi de vis met komijn en paprikapoeder.",
+    "Bak 3 tot 4 minuten per kant tot de vis luchtig bros is.",
+    "Maak een dressing van yoghurt en limoensap.",
+    "Vul de tortilla's met vis, kool en dressing; garneer met koriander."
+   ],
+   "source_note": "Originele uitwerking op basis van gezonde, snelle basiscombinaties."
+  },
+  {
+   "id": "pasta-groenten",
+   "title": "Volkoren pasta met geroosterde groenten",
+   "time": 25,
+   "difficulty": "Makkelijk",
+   "category": "Diner",
+   "tags": [
+    "vegetarisch",
+    "batch"
+   ],
+   "servings": 3,
+   "ingredients": [
+    "250 g volkoren pasta",
+    "1 aubergine",
+    "1 courgette",
+    "1 rode ui",
+    "2 el olijfolie",
+    "Pesto (light)",
+    "Parmezaan (klein beetje)",
+    "Basilicum"
+   ],
+   "steps": [
+    "Verwarm de oven op 210 °C.",
+    "Snijd groenten in blokjes, besprenkel met olie en rooster 20 minuten.",
+    "Kook de pasta al dente.",
+    "Meng pasta, groenten en pesto; serveer met parmezaan en basilicum."
+   ],
+   "source_note": "Originele uitwerking op basis van gezonde, snelle basiscombinaties."
+  },
+  {
+   "id": "smoothie-groen",
+   "title": "Groene smoothie met banaan",
+   "time": 5,
+   "difficulty": "Heel makkelijk",
+   "category": "Drankje",
+   "tags": [
+    "vegetarisch",
+    "glutenvrij",
+    "snel",
+    "high-protein"
+   ],
+   "servings": 1,
+   "ingredients": [
+    "1 banaan (bevroren)",
+    "1 handje spinazie",
+    "150 ml water of plantaardige drink",
+    "150 g skyr",
+    "1 el pindakaas",
+    "Halve kiwi"
+   ],
+   "steps": [
+    "Doe alle ingrediënten in de blender.",
+    "Mix 30 seconden tot glad.",
+    "Serveer direct."
+   ],
+   "source_note": "Originele uitwerking op basis van gezonde, snelle basiscombinaties."
+  },
+  {
+   "id": "soep-tomaat-geroosterd",
+   "title": "Geroosterde tomatensoep",
+   "time": 35,
+   "difficulty": "Gemiddeld",
+   "category": "Soep",
+   "tags": [
+    "vegetarisch",
+    "glutenvrij",
+    "batch"
+   ],
+   "servings": 4,
+   "ingredients": [
+    "1 kg tomaten",
+    "1 rode paprika",
+    "1 ui",
+    "2 teen knoflook",
+    "1 el olijfolie",
+    "500 ml groentebouillon",
+    "Basilicum",
+    "Zout en peper"
+   ],
+   "steps": [
+    "Rooster tomaten, paprika, ui en knoflook 25 minuten op 200 °C.",
+    "Pureer alles met de bouillon.",
+    "Breng op smaak en serveer met basilicum."
+   ],
+   "source_note": "Originele uitwerking op basis van gezonde, snelle basiscombinaties."
+  },
+  {
+   "id": "rijstsalade-kip",
+   "title": "Rijstsalade met kip en edamame",
+   "time": 20,
+   "difficulty": "Makkelijk",
+   "category": "Lunch",
+   "tags": [
+    "high-protein",
+    "glutenvrij",
+    "meal-prep"
+   ],
+   "servings": 3,
+   "ingredients": [
+    "150 g zilvervliesrijst",
+    "2 kipfilets (gegaard)",
+    "150 g edamame",
+    "1 komkommer",
+    "1 paprika",
+    "2 el sojasaus",
+    "1 el rijstazijn",
+    "1 el olijfolie"
+   ],
+   "steps": [
+    "Kook de rijst en laat afkoelen.",
+    "Snijd kip, komkommer en paprika.",
+    "Meng sojasaus, azijn en olie als dressing.",
+    "Schep alles door de rijst en verdeel over potjes."
+   ],
+   "source_note": "Originele uitwerking op basis van gezonde, snelle basiscombinaties."
+  },
+  {
+   "id": "aardappel-geroosterd",
+   "title": "Geroosterde zoete aardappel met kwark",
+   "time": 35,
+   "difficulty": "Makkelijk",
+   "category": "Diner",
+   "tags": [
+    "vegetarisch",
+    "glutenvrij"
+   ],
+   "servings": 2,
+   "ingredients": [
+    "2 zoete aardappelen",
+    "1 el olijfolie",
+    "1 tl kerriepoeder",
+    "150 g magere kwark",
+    "Sap van 1/2 limoen",
+    "Bieslook",
+    "Kikkererwten uit blik (optioneel)"
+   ],
+   "steps": [
+    "Verwarm de oven op 200 °C.",
+    "Snijd aardappelen in partjes, meng met olie en kerrie.",
+    "Rooster 25 tot 30 minuten tot ze zacht zijn.",
+    "Meng kwark met limoensap en zout.",
+    "Serveer met de kwarkdip en bieslook."
+   ],
+   "source_note": "Originele uitwerking op basis van gezonde, snelle basiscombinaties."
+  },
+  {
+   "id": "chili-sin-carne",
+   "title": "Chili sin carne met bonen",
+   "time": 30,
+   "difficulty": "Makkelijk",
+   "category": "Diner",
+   "tags": [
+    "vegan",
+    "glutenvrij",
+    "batch",
+    "high-protein"
+   ],
+   "servings": 4,
+   "ingredients": [
+    "1 ui",
+    "1 paprika",
+    "2 teen knoflook",
+    "1 blik kidneybonen",
+    "1 blik zwarte bonen",
+    "1 blik tomaten in blokjes",
+    "1 el komijn",
+    "1 tl chilipoeder",
+    "150 g sojagranulaat (gehydrateerd)"
+   ],
+   "steps": [
+    "Fruit ui, paprika en knoflook in de olie.",
+    "Voeg sojagranulaat en kruiden toe en bak 3 minuten.",
+    "Voeg tomaten en bonen toe, laat 20 minuten pruttelen.",
+    "Serveer met yoghurt en koriander."
+   ],
+   "source_note": "Originele uitwerking op basis van gezonde, snelle basiscombinaties."
+  },
+  {
+   "id": "kwark-bessen-bowl",
+   "title": "Kwark-bessen bowl met granola",
+   "time": 5,
+   "difficulty": "Heel makkelijk",
+   "category": "Ontbijt",
+   "tags": [
+    "vegetarisch",
+    "high-protein",
+    "snel"
+   ],
+   "servings": 1,
+   "ingredients": [
+    "200 g magere kwark",
+    "100 g gemengde bessen",
+    "2 el ongezoete granola",
+    "1 el pompoenpitten",
+    "Snufje kaneel"
+   ],
+   "steps": [
+    "Schep kwark in een kom.",
+    "Leg bessen erop en strooi granola en pitten erover.",
+    "Bestuif met kaneel."
+   ],
+   "source_note": "Originele uitwerking op basis van gezonde, snelle basiscombinaties."
+  }
+ ]
+}

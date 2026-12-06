@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="nl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gezonde recepten · recepten.thomvdveen.nl</title>
+<meta name="description" content="Gezonde, makkelijke recepten. Zoek en filter op categorie, tijd, moeilijkheid en dieet.">
+<style>
+:root{--bg:#0f1115;--surface:#171a21;--card:#1d2129;--text:#eef1f6;--muted:#9aa3b2;--accent:#34d399;--accent-2:#60a5fa;--border:#2a303b;--chip:#252b36;--shadow:0 10px 30px rgba(0,0,0,.35)}
+[data-theme="light"]{--bg:#f6f7f9;--surface:#ffffff;--card:#ffffff;--text:#131720;--muted:#5b6474;--accent:#059669;--accent-2:#2563eb;--border:#e3e7ee;--chip:#eef2f6;--shadow:0 10px 30px rgba(20,30,50,.08)}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);transition:background .25s,color .25s}
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--surface) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.bar{display:flex;align-items:center;gap:16px;padding:14px 0;flex-wrap:wrap}
+.brand{font-weight:800;font-size:1.2rem;letter-spacing:-.02em;margin-right:auto}
+.brand span{color:var(--accent)}
+.search{flex:1 1 280px;max-width:460px;position:relative}
+.search input{width:100%;padding:11px 14px 11px 40px;border-radius:12px;border:1px solid var(--border);background:var(--card);color:var(--text);font-size:15px;outline:none}
+.search input:focus{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 25%,transparent)}
+.search::before{content:"⌕";position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--muted);font-size:18px}
+.theme-btn{border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:12px;padding:9px 12px;cursor:pointer;font-size:14px}
+.hero{padding:44px 0 24px}
+.hero h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.05;margin:0 0 10px;letter-spacing:-.03em}
+.hero p{color:var(--muted);margin:0;max-width:640px;font-size:1.05rem}
+.filters{display:grid;gap:14px;padding:18px;background:var(--surface);border:1px solid var(--border);border-radius:18px;margin:18px 0 8px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.row-label{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);width:100px}
+.chip{border:1px solid var(--border);background:var(--chip);color:var(--text);padding:7px 13px;border-radius:999px;cursor:pointer;font-size:14px;transition:.15s}
+.chip:hover{border-color:var(--accent)}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#04120c;font-weight:600}
+.meta{display:flex;justify-content:space-between;align-items:center;margin:16px 0;color:var(--muted);font-size:14px;flex-wrap:wrap;gap:10px}
+.reset{background:none;border:none;color:var(--accent-2);cursor:pointer;font-size:14px;padding:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px;padding-bottom:60px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:20px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px;cursor:pointer;transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-3px);border-color:var(--accent)}
+.card h3{margin:0;font-size:1.15rem;letter-spacing:-.01em}
+.badges{display:flex;gap:6px;flex-wrap:wrap}
+.badge{font-size:12px;padding:4px 9px;border-radius:8px;background:var(--chip);color:var(--muted)}
+.badge.t{color:var(--accent-2)}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.tag{font-size:12px;color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 40%,transparent);padding:2px 8px;border-radius:999px}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:60px 0}
+dialog{border:none;border-radius:20px;background:var(--surface);color:var(--text);width:min(680px,94vw);padding:0;box-shadow:var(--shadow)}
+dialog::backdrop{background:rgba(0,0,0,.55)}
+.dlg{padding:26px}
+.dlg h2{margin:0 0 8px;font-size:1.6rem;letter-spacing:-.02em}
+.dlg h4{margin:20px 0 8px;color:var(--accent);text-transform:uppercase;font-size:13px;letter-spacing:.08em}
+.dlg ul,.dlg ol{padding-left:20px;margin:0;line-height:1.7}
+.close{float:right;border:none;background:var(--chip);color:var(--text);width:36px;height:36px;border-radius:50%;cursor:pointer;font-size:18px}
+footer{border-top:1px solid var(--border);color:var(--muted);font-size:13px;padding:24px 0;text-align:center}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <div class="brand">Gezond<span>Koken</span></div>
+    <label class="search"><input id="q" type="search" placeholder="Zoek op recept, ingrediënt of tag…" aria-label="Zoeken"></label>
+    <button class="theme-btn" id="theme" aria-label="Wissel thema">🌙 Donker</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Gezond eten,<br>zonder gedoe.</h1>
+    <p id="updated">Makkelijke recepten die je in een kwartier of half uur maakt. Nieuwe recepten elke maand.</p>
+  </section>
+
+  <section class="filters" aria-label="Filters">
+    <div class="row"><span class="row-label">Categorie</span><div id="f-cat" class="row"></div></div>
+    <div class="row"><span class="row-label">Tijd</span><div id="f-time" class="row"></div></div>
+    <div class="row"><span class="row-label">Niveau</span><div id="f-diff" class="row"></div></div>
+    <div class="row"><span class="row-label">Dieet</span><div id="f-tag" class="row"></div></div>
+    <div class="row"><span class="row-label">Sorteren</span>
+      <select id="sort" class="chip" style="background:var(--chip);color:var(--text)">
+        <option value="title">Naam A–Z</option><option value="time">Snelst eerst</option>
+      </select></div>
+  </section>
+
+  <div class="meta"><span id="count"></span><button class="reset" id="reset">Filters wissen</button></div>
+  <section class="grid" id="grid"></section>
+</main>
+
+<dialog id="dlg"><div class="dlg" id="dlg-body"></div></dialog>
+
+<footer class="wrap">recepten.thomvdveen.nl · Originele uitwerkingen op basis van gezonde basiscombinaties · Bijgewerkt maandelijks</footer>
+
+<script>
+const LABELS={time:{"≤15":"≤ 15 min",">15":"> 15 min"},tags:{vegetarisch:"Vegetarisch",vegan:"Vegan",glutenvrij:"Glutenvrij","high-protein":"Veel eiwit",snel:"Snel",batch:"Batch cooken","meal-prep":"Meal prep","omega-3":"Omega-3"}};
+const state={q:"",cat:"Alle",time:"Alle",diff:"Alle",tag:"Alle",sort:"title"};
+let recipes=[];
+
+const $=s=>document.querySelector(s);
+const uniq=a=>[...new Set(a)];
+
+function chips(el,options,key){
+  el.innerHTML="";
+  options.forEach(o=>{
+    const b=document.createElement("button");
+    b.className="chip";b.textContent=o.label;b.setAttribute("aria-pressed",state[key]===o.value);
+    b.onclick=()=>{state[key]=o.value;render();};
+    el.appendChild(b);
+  });
+}
+
+function matches(r){
+  const q=state.q.trim().toLowerCase();
+  if(q){
+    const hay=[r.title,r.category,...r.tags,...r.ingredients].join(" ").toLowerCase();
+    if(!q.split(/\s+/).every(w=>hay.includes(w))) return false;
+  }
+  if(state.cat!=="Alle"&&r.category!==state.cat) return false;
+  if(state.diff!=="Alle"&&r.difficulty!==state.diff) return false;
+  if(state.tag!=="Alle"&&!r.tags.includes(state.tag)) return false;
+  if(state.time==="≤15"&&r.time>15) return false;
+  if(state.time===">15"&&r.time<=15) return false;
+  return true;
+}
+
+function render(){
+  const cats=uniq(recipes.map(r=>r.category)).sort();
+  const diffs=uniq(recipes.map(r=>r.difficulty));
+  const tags=uniq(recipes.flatMap(r=>r.tags));
+  chips($("#f-cat"),["Alle",...cats].map(v=>({value:v,label:v})),"cat");
+  chips($("#f-time"),[{value:"Alle",label:"Alle"},{value:"≤15",label:"≤ 15 min"},{value:">15",label:"> 15 min"}],"time");
+  chips($("#f-diff"),["Alle",...diffs].map(v=>({value:v,label:v})),"diff");
+  chips($("#f-tag"),["Alle",...tags].map(v=>({value:v,label:LABELS.tags[v]||v})),"tag");
+  $("#sort").value=state.sort;
+
+  let list=recipes.filter(matches);
+  list.sort(state.sort==="time"?(a,b)=>a.time-b.time:(a,b)=>a.title.localeCompare(b.title,"nl"));
+  $("#count").textContent=`${list.length} van ${recipes.length} recepten`;
+  const grid=$("#grid");grid.innerHTML="";
+  if(!list.length){grid.innerHTML='<div class="empty">Geen recepten gevonden. Probeer andere filters.</div>';return;}
+  list.forEach(r=>{
+    const c=document.createElement("article");c.className="card";c.tabIndex=0;
+    c.innerHTML=`<div class="badges"><span class="badge t">⏱ ${r.time} min</span><span class="badge">${r.difficulty}</span><span class="badge">${r.category}</span></div>
+      <h3></h3><div class="tags">${r.tags.map(t=>`<span class="tag">${LABELS.tags[t]||t}</span>`).join("")}</div>`;
+    c.querySelector("h3").textContent=r.title;
+    c.onclick=()=>openRecipe(r);c.onkeydown=e=>{if(e.key==="Enter")openRecipe(r)};
+    grid.appendChild(c);
+  });
+}
+
+function openRecipe(r){
+  const b=$("#dlg-body");b.innerHTML="";
+  const x=document.createElement("button");x.className="close";x.textContent="✕";x.onclick=()=>$("#dlg").close();
+  const h=document.createElement("h2");h.textContent=r.title;
+  const p=document.createElement("p");p.style.color="var(--muted)";p.textContent=`⏱ ${r.time} min · ${r.difficulty} · ${r.servings} porties · ${r.category}`;
+  const hi=document.createElement("h4");hi.textContent="Ingrediënten";
+  const ul=document.createElement("ul");r.ingredients.forEach(i=>{const li=document.createElement("li");li.textContent=i;ul.appendChild(li)});
+  const hs=document.createElement("h4");hs.textContent="Bereiding";
+  const ol=document.createElement("ol");r.steps.forEach(s=>{const li=document.createElement("li");li.textContent=s;ol.appendChild(li)});
+  b.append(x,h,p,hi,ul,hs,ol);
+  $("#dlg").showModal();
+}
+
+function applyTheme(t){
+  document.documentElement.dataset.theme=t;
+  $("#theme").textContent=t==="dark"?"🌙 Donker":"☀️ Licht";
+  try{localStorage.setItem("recepten-theme",t)}catch(e){}
+}
+$("#theme").onclick=()=>applyTheme(document.documentElement.dataset.theme==="dark"?"light":"dark");
+try{const saved=localStorage.getItem("recepten-theme");if(saved)applyTheme(saved);else if(matchMedia("(prefers-color-scheme: light)").matches)applyTheme("light");else applyTheme("dark");}catch(e){}
+
+$("#q").oninput=e=>{state.q=e.target.value;render();};
+$("#sort").onchange=e=>{state.sort=e.target.value;render();};
+$("#reset").onclick=()=>{Object.assign(state,{q:"",cat:"Alle",time:"Alle",diff:"Alle",tag:"Alle"});$("#q").value="";render();};
+$("#dlg").addEventListener("click",e=>{if(e.target.id==="dlg")e.target.close();});
+
+fetch("data/recipes.json").then(r=>r.json()).then(d=>{
+  recipes=d.recipes;
+  $("#updated").textContent=`Makkelijke, gezonde recepten. Laatst bijgewerkt: ${d.month} · ${recipes.length} recepten.`;
+  render();
+}).catch(()=>{$("#grid").innerHTML='<div class="empty">Recepten konden niet worden geladen.</div>';});
+</script>
+</body>
+</html>
